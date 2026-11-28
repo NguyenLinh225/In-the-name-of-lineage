@@ -1,0 +1,57 @@
+dataset,module,group,pct_cells_any
+dental_pulp,Mesenchymal / fibroblast,Assigned,99.6
+dental_pulp,Mesenchymal / fibroblast,Unassigned,99.4
+dental_pulp,MSC surface (CD73/90/105),Assigned,16.9
+dental_pulp,MSC surface (CD73/90/105),Unassigned,15.1
+dental_pulp,Pericyte / smooth muscle,Assigned,55.4
+dental_pulp,Pericyte / smooth muscle,Unassigned,40.6
+dental_pulp,Endothelial,Assigned,10.3
+dental_pulp,Endothelial,Unassigned,10.4
+dental_pulp,Immune,Assigned,23.2
+dental_pulp,Immune,Unassigned,22.3
+dental_pulp,Proliferating,Assigned,0.1
+dental_pulp,Proliferating,Unassigned,0.0
+dental_pulp,median UMI/reads,Assigned,2276.0
+dental_pulp,median UMI/reads,Unassigned,1710.0
+sat_svf,Mesenchymal / fibroblast,Assigned,99.0
+sat_svf,Mesenchymal / fibroblast,Unassigned,99.6
+sat_svf,MSC surface (CD73/90/105),Assigned,25.4
+sat_svf,MSC surface (CD73/90/105),Unassigned,26.9
+sat_svf,Pericyte / smooth muscle,Assigned,2.9
+sat_svf,Pericyte / smooth muscle,Unassigned,3.1
+sat_svf,Endothelial,Assigned,0.9
+sat_svf,Endothelial,Unassigned,1.1
+sat_svf,Immune,Assigned,7.6
+sat_svf,Immune,Unassigned,8.3
+sat_svf,Proliferating,Assigned,0.3
+sat_svf,Proliferating,Unassigned,0.2
+sat_svf,median UMI/reads,Assigned,717.0
+sat_svf,median UMI/reads,Unassigned,737.0
+facial,Mesenchymal / fibroblast,Assigned,100.0
+facial,Mesenchymal / fibroblast,Unassigned,100.0
+facial,MSC surface (CD73/90/105),Assigned,66.9
+facial,MSC surface (CD73/90/105),Unassigned,64.8
+facial,Pericyte / smooth muscle,Assigned,52.0
+facial,Pericyte / smooth muscle,Unassigned,51.9
+facial,Endothelial,Assigned,18.0
+facial,Endothelial,Unassigned,16.9
+facial,Immune,Assigned,37.2
+facial,Immune,Unassigned,38.2
+facial,Proliferating,Assigned,0.7
+facial,Proliferating,Unassigned,0.4
+facial,median UMI/reads,Assigned,2558.5
+facial,median UMI/reads,Unassigned,2446.5
+annulus_fibrosus,Mesenchymal / fibroblast,Assigned,100.0
+annulus_fibrosus,Mesenchymal / fibroblast,Unassigned,100.0
+annulus_fibrosus,MSC surface (CD73/90/105),Assigned,99.9
+annulus_fibrosus,MSC surface (CD73/90/105),Unassigned,99.8
+annulus_fibrosus,Pericyte / smooth muscle,Assigned,49.9
+annulus_fibrosus,Pericyte / smooth muscle,Unassigned,44.0
+annulus_fibrosus,Endothelial,Assigned,0.1
+annulus_fibrosus,Endothelial,Unassigned,0.1
+annulus_fibrosus,Immune,Assigned,2.7
+annulus_fibrosus,Immune,Unassigned,2.5
+annulus_fibrosus,Proliferating,Assigned,12.3
+annulus_fibrosus,Proliferating,Unassigned,11.6
+annulus_fibrosus,median UMI/reads,Assigned,23141.0
+annulus_fibrosus,median UMI/reads,Unassigned,21083.0

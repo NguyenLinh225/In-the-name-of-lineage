@@ -1,0 +1,121 @@
+gene,lineage_group,gap_log2
+MASP1,Neural crest,4.667
+TFPI2,Neural crest,4.578
+TGM2,Neural crest,3.908
+NPTX1,Neural crest,3.8
+GDF5,Neural crest,3.679
+MMP1,Neural crest,3.652
+ITGBL1,Neural crest,3.531
+STC1,Neural crest,3.512
+ABCG2,Neural crest,3.335
+CD9,Neural crest,3.223
+AHR,Neural crest,3.175
+CPA4,Neural crest,3.067
+NQO1,Neural crest,3.066
+PTGS2,Neural crest,3.03
+ACSL5,Neural crest,3.029
+TNFSF4,Neural crest,2.988
+HAPLN1,Neural crest,2.83
+PAX3,Neural crest,2.793
+MEDAG,Neural crest,2.737
+MAPK13,Neural crest,2.706
+SPOCD1,Neural crest,2.701
+MYO7A,Neural crest,2.664
+SP100,Neural crest,2.66
+HACE1,Neural crest,2.636
+COL5A3,Neural crest,2.576
+DLX2,Neural crest,2.547
+LAPTM5,Neural crest,2.493
+ABCA3,Neural crest,2.407
+ITGA8,Neural crest,2.356
+CLSTN2,Neural crest,2.339
+GRK5,Neural crest,2.28
+CASP4,Neural crest,2.208
+NRP1,Neural crest,2.185
+STC2,Neural crest,2.151
+CHRDL1,Neural crest,2.126
+GNG11,Neural crest,2.087
+SLC41A2,Neural crest,2.07
+RGS10,Neural crest,2.039
+TLR4,Neural crest,2.038
+SLC7A11,Neural crest,2.029
+ZIC1,Paraxial mesoderm,4.193
+DGKI,Paraxial mesoderm,3.988
+LOC100240735,Paraxial mesoderm,3.555
+BOC,Paraxial mesoderm,3.553
+TMEFF2,Paraxial mesoderm,3.391
+HGF,Paraxial mesoderm,3.388
+C1QTNF3,Paraxial mesoderm,3.361
+NEFL,Paraxial mesoderm,3.322
+STMN2,Paraxial mesoderm,3.32
+NEFM,Paraxial mesoderm,3.278
+SPOCK1,Paraxial mesoderm,3.274
+MEOX2,Paraxial mesoderm,3.193
+LOC400043,Paraxial mesoderm,3.161
+MEGF10,Paraxial mesoderm,3.155
+AOC3,Paraxial mesoderm,3.034
+RIMS1,Paraxial mesoderm,2.929
+FOXD1,Paraxial mesoderm,2.896
+GRIA3,Paraxial mesoderm,2.854
+RASL12,Paraxial mesoderm,2.755
+ABCA9,Paraxial mesoderm,2.746
+MXRA5,Paraxial mesoderm,2.718
+TMEM178A,Paraxial mesoderm,2.695
+ALDH1A2,Paraxial mesoderm,2.67
+CTHRC1,Paraxial mesoderm,2.648
+ANGPT1,Paraxial mesoderm,2.53
+ECM2,Paraxial mesoderm,2.503
+LFNG,Paraxial mesoderm,2.479
+FIBIN,Paraxial mesoderm,2.441
+EBF3,Paraxial mesoderm,2.426
+LOC645638,Paraxial mesoderm,2.422
+COL16A1,Paraxial mesoderm,2.213
+MMP25,Paraxial mesoderm,2.204
+MAOA,Paraxial mesoderm,2.087
+MDGA1,Paraxial mesoderm,2.083
+STAC,Paraxial mesoderm,2.075
+CNTNAP3B,Paraxial mesoderm,2.071
+TCF7L2,Paraxial mesoderm,2.031
+APBA1,Paraxial mesoderm,2.027
+IGDCC4,Paraxial mesoderm,2.004
+KCND2,Paraxial mesoderm,1.98
+HAND2,Lateral plate mesoderm,4.958
+HHIP,Lateral plate mesoderm,4.89
+NKD2,Lateral plate mesoderm,4.15
+CXADR,Lateral plate mesoderm,3.495
+PCDH10,Lateral plate mesoderm,3.357
+SLC7A8,Lateral plate mesoderm,3.329
+AXIN2,Lateral plate mesoderm,3.059
+AFAP1L2,Lateral plate mesoderm,2.983
+DOK5,Lateral plate mesoderm,2.733
+ADD2,Lateral plate mesoderm,2.729
+PRSS35,Lateral plate mesoderm,2.706
+TEK,Lateral plate mesoderm,2.499
+HEYL,Lateral plate mesoderm,2.417
+GATA6,Lateral plate mesoderm,2.294
+BNC1,Lateral plate mesoderm,2.165
+ARNT2,Lateral plate mesoderm,2.046
+ID2,Lateral plate mesoderm,2.043
+SLC16A9,Lateral plate mesoderm,2.023
+NSG1,Lateral plate mesoderm,2.004
+DISP1,Lateral plate mesoderm,1.857
+ROR1,Lateral plate mesoderm,1.843
+RHOD,Lateral plate mesoderm,1.842
+COL14A1,Lateral plate mesoderm,1.835
+ARHGAP24,Lateral plate mesoderm,1.804
+EPHB2,Lateral plate mesoderm,1.783
+RHOU,Lateral plate mesoderm,1.714
+GPR126,Lateral plate mesoderm,1.637
+TPD52L1,Lateral plate mesoderm,1.632
+C1orf53,Lateral plate mesoderm,1.63
+BCL11A,Lateral plate mesoderm,1.627
+SH3BP5,Lateral plate mesoderm,1.616
+DPYSL3,Lateral plate mesoderm,1.599
+IQCA1,Lateral plate mesoderm,1.599
+PLEKHB1,Lateral plate mesoderm,1.589
+FAM174B,Lateral plate mesoderm,1.581
+CAPN6,Lateral plate mesoderm,1.559
+CD83,Lateral plate mesoderm,1.553
+DSP,Lateral plate mesoderm,1.533
+SH3BGRL2,Lateral plate mesoderm,1.515
+WNT2B,Lateral plate mesoderm,1.514

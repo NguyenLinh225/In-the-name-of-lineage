@@ -1,0 +1,28 @@
+dataset,reference,n,cNCC,tNCC,SM,LPM,Limb,Unassigned
+Dental pulp mesenchyme,iMSC,5756,20.6,13.3,2.7,0.0,0.1,63.2
+Dental pulp mesenchyme,Expanded,5756,8.1,22.0,2.4,10.3,1.3,55.9
+Dental pulp mesenchyme,Progenitor,5756,0.8,4.3,0.6,0.6,0.3,93.2
+Orbital fibroblasts,iMSC,11356,16.7,5.2,0.1,1.8,10.2,66.0
+Orbital fibroblasts,Expanded,11356,2.6,36.4,5.6,0.2,0.0,55.1
+Orbital fibroblasts,Progenitor,11356,0.1,0.1,0.2,0.0,0.7,99.0
+Facial fat SVF,iMSC,4290,2.5,0.4,8.0,0.0,12.3,76.8
+Facial fat SVF,Expanded,4290,0.4,8.8,18.3,0.0,0.7,71.9
+Facial fat SVF,Progenitor,4290,2.9,2.2,0.5,0.3,0.7,93.5
+Subcut. abdominal ADSC,iMSC,2310,2.5,0.0,1.1,11.6,27.5,57.2
+Subcut. abdominal ADSC,Expanded,2310,0.7,91.1,0.2,0.1,0.0,7.9
+Subcut. abdominal ADSC,Progenitor,2310,0.0,0.0,0.1,0.0,0.2,99.7
+Subcut. gluteofemoral ADSC,iMSC,1993,1.1,0.0,0.2,7.1,47.1,44.5
+Subcut. gluteofemoral ADSC,Expanded,1993,0.6,82.6,0.8,0.3,0.0,15.7
+Subcut. gluteofemoral ADSC,Progenitor,1993,0.1,0.0,0.0,0.0,0.0,99.9
+Subcut. abdominal SVF,iMSC,2961,6.4,1.1,15.0,0.0,0.6,76.8
+Subcut. abdominal SVF,Expanded,2961,0.5,15.2,19.8,0.0,0.0,64.6
+Subcut. abdominal SVF,Progenitor,2961,0.8,0.4,0.0,0.1,1.7,97.0
+Visceral omental SVF,iMSC,1018,0.2,0.2,64.9,0.0,1.1,33.6
+Visceral omental SVF,Expanded,1018,3.9,13.1,8.5,4.5,0.0,69.9
+Visceral omental SVF,Progenitor,1018,0.0,0.0,0.0,0.6,7.5,91.9
+Bone marrow MSC,iMSC,7506,0.8,0.2,2.1,18.8,6.7,71.5
+Bone marrow MSC,Expanded,7506,21.3,60.6,0.1,0.8,0.0,17.2
+Bone marrow MSC,Progenitor,7506,0.0,0.0,0.0,0.0,0.0,100.0
+Annulus fibrosus (disc),iMSC,4730,4.2,1.6,6.8,2.1,21.0,64.3
+Annulus fibrosus (disc),Expanded,4730,3.6,72.9,1.2,0.3,0.2,21.8
+Annulus fibrosus (disc),Progenitor,4730,0.0,0.0,0.0,0.0,0.0,100.0

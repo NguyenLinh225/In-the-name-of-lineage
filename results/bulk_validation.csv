@@ -1,0 +1,29 @@
+sample,version,top_line,call,cNCC,tNCC,SM,LPM,Limb
+cNCC-iMSC rep1,unweighted,cNCC,Neural crest,0.988,0.908,-0.068,0.29,0.322
+cNCC-iMSC rep1,weighted_x5,cNCC,Neural crest,0.991,0.919,0.377,-0.013,0.603
+cNCC-iMSC rep2,unweighted,cNCC,Neural crest,0.987,0.933,0.004,0.316,0.348
+cNCC-iMSC rep2,weighted_x5,cNCC,Neural crest,0.993,0.924,0.392,0.021,0.578
+tNCC-iMSC rep1,unweighted,tNCC,Neural crest,0.922,0.981,-0.01,0.273,0.308
+tNCC-iMSC rep1,weighted_x5,tNCC,Neural crest,0.898,0.979,0.37,-0.051,0.492
+tNCC-iMSC rep2,unweighted,tNCC,Neural crest,0.912,0.984,0.079,0.269,0.37
+tNCC-iMSC rep2,weighted_x5,tNCC,Neural crest,0.922,0.972,0.445,-0.026,0.638
+SM-iMSC rep1,unweighted,SM,Paraxial mesoderm,-0.001,0.066,0.979,0.292,0.482
+SM-iMSC rep1,weighted_x5,SM,Paraxial mesoderm,0.355,0.398,0.986,0.141,0.446
+SM-iMSC rep2,unweighted,SM,Paraxial mesoderm,-0.047,0.002,0.977,0.305,0.471
+SM-iMSC rep2,weighted_x5,SM,Paraxial mesoderm,0.369,0.398,0.987,0.078,0.5
+LPM-iMSC rep1,unweighted,LPM,Lateral plate (LPM+Limb),0.313,0.265,0.294,0.997,0.752
+LPM-iMSC rep1,weighted_x5,LPM,Lateral plate (LPM+Limb),0.009,-0.039,0.126,0.988,0.224
+LPM-iMSC rep2,unweighted,LPM,Lateral plate (LPM+Limb),0.298,0.261,0.305,0.995,0.748
+LPM-iMSC rep2,weighted_x5,LPM,Lateral plate (LPM+Limb),-0.013,-0.045,0.092,0.989,0.198
+Limb-iMSC rep1,unweighted,Limb,Lateral plate (LPM+Limb),0.309,0.334,0.487,0.712,0.968
+Limb-iMSC rep1,weighted_x5,Limb,Lateral plate (LPM+Limb),0.592,0.57,0.479,0.208,0.983
+Limb-iMSC rep2,unweighted,Limb,Lateral plate (LPM+Limb),0.388,0.312,0.388,0.756,0.943
+Limb-iMSC rep2,weighted_x5,Limb,Lateral plate (LPM+Limb),0.601,0.565,0.44,0.207,0.981
+Dental pulp MSC,unweighted,cNCC,Neural crest,0.541,0.516,0.155,0.384,0.359
+Dental pulp MSC,weighted_x5,tNCC,Neural crest,0.455,0.459,0.05,0.037,0.258
+Adipose MSC,unweighted,Limb,Undetermined,0.452,0.387,0.387,0.387,0.458
+Adipose MSC,weighted_x5,SM,Paraxial mesoderm,0.268,0.224,0.504,0.092,0.405
+BM-MSC,unweighted,cNCC,Undetermined,0.511,0.388,0.299,0.48,0.507
+BM-MSC,weighted_x5,SM,Paraxial mesoderm,0.283,0.255,0.435,0.033,0.286
+FAP,unweighted,cNCC,Undetermined,0.443,0.33,0.305,0.314,0.437
+FAP,weighted_x5,Limb,Lateral plate (LPM+Limb),0.486,0.482,0.405,-0.001,0.589
